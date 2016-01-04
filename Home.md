@@ -1,2 +1,2 @@
 ## Table of contents
-* [Setup instructions]()
+* [Setup instructions](https://github.com/baderzone/biopartsdb/wiki/installation)
