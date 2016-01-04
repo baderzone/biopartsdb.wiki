@@ -5,7 +5,7 @@ BioPartsDB relies on Ruby (1.9.x) and MySQL (5.0.x).
 We recommend to install Ruby using [rbenv] (https://github.com/sstephenson/rbenv/)
 MySQL can be downloaded from [www.mysql.com] (http://www.mysql.com)
 
-Installation
+Setup
 ---
 
 * Clone the BioPartsDB repository:
@@ -30,7 +30,4 @@ Installation
 
 * Open your favorite browser and go to http://localhost:8080 to use BioPartsDB.
 
-License
----
 
-The source code is released under the [MIT license](https://en.wikipedia.org/wiki/MIT_License).
