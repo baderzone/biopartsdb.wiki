@@ -1,4 +1,4 @@
-Welcome to the BioPartsDB Wiki!
+# Welcome to the BioPartsDB Wiki!
 
-Table of contents
+## Table of contents
 * [Setup instructions]()
