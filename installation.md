@@ -21,6 +21,6 @@ Setup
 * Load BioPartsDB systems data:
   `rake db:seed`
 * Run BioPartsDB serve: rails s puma
-* Open your favorite browser and go to http://localhost:8080 to use BioPartsDB.
+* Open your favorite browser and go to http://localhost:3000 to use BioPartsDB.
 
 
