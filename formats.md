@@ -11,6 +11,15 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 1. **Sequence**
 
 Each row is a biological part.
+
 ## BioPartsDB oligo files
+The system requires a Comma Separated Values (CSV) file with the following columns.
+1. Plate Name: arbitrary alpha numerical name
+1. Well: A01 to H12 (for 96-well plate)
+1. Part Name: part name matching the one in the database
+1. Oligo Name: arbitrary alpha numerical name
+1. Oligo Sequence: DNA sequence
+
+Each row is a well in the plate.
 
 ## BioPartsDB sequencing reports
