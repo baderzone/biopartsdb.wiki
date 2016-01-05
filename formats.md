@@ -1,6 +1,4 @@
 ## BioPartsBuilder design file
-
-## BioPartsDB oligo files
 The system requires a Comma Separated Values (CSV) file with the following columns.
 
 1. **Part Name**: arbitrary alpha numerical name
@@ -13,4 +11,6 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 1. **Sequence**
 
 Each row is a biological part.
+## BioPartsDB oligo files
+
 ## BioPartsDB sequencing reports
