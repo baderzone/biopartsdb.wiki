@@ -24,3 +24,10 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 Each row is a well in the plate.
 
 ## BioPartsDB sequencing reports
+The system requires a Comma Separated Values (CSV) file with the following columns.
+
+**Plate Name**. It must be the same name assigned by BioPartsDB
+**Well**: A01 to H12 (for 96-well plate)
+**Sequencing QC**: PASS, FAIL, CHECK, FIXABLE, MISLABELLED
+
+Each row is a well in the plate.
