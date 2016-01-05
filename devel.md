@@ -1,5 +1,5 @@
 ## General guidelines
-BioPartsDB is written entirely on top of Ruby on Rails; users familiar with the framework 
+BioPartsDB is written entirely on top of [RubyOnRails](http://rubyonrails.org); users familiar with the framework 
 should be able to easily modify the software. 
 
 For each module, you will find:
