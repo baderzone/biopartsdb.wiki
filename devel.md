@@ -18,4 +18,6 @@ create, edit, destroy database tables instead of custom SQL query.
 BioPartsDB uses a systematic structure to describe experiments. For each experiment, there is a main table storing 
 experiments information, and a table to store the product of the experiment. For example, for sPCR, there is a sPCR
 table to store experiment information, and an sPCRProduct table to store information about PCR products. 
+Plates are organised hierarchically; the system has a table to keep track of plate information (e.g. name), and an associate PlateWell table to keep track of the content of each well. 
+
 
