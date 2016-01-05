@@ -10,24 +10,17 @@ Setup
 
 * Clone the BioPartsDB repository:
   `git clone https://github.com/biopartsapps/biopartsdb`
-
 * Go to the biopartsdb directory.
   `cd biopartsdb`
-
 * Install the gems required by BioPartsDB:
   `bundle install`
-
 * Edit the file config/database.yml to match your MySQL configuration.
-
 * Create the BioPartsDB database:
   `rake db:create`
   `rake db:migrate`
-  
 * Load BioPartsDB systems data:
   `rake db:seed`
-  
 * Run BioPartsDB serve: rails s puma
-
 * Open your favorite browser and go to http://localhost:8080 to use BioPartsDB.
 
 
