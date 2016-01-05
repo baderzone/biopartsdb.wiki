@@ -3,7 +3,7 @@ Required software
 
 BioPartsDB relies on Ruby (1.9.x) and MySQL (5.0.x).
 We recommend to install Ruby using [rbenv] (https://github.com/sstephenson/rbenv/)
-MySQL can be downloaded from [www.mysql.com] (http://www.mysql.com)
+MySQL can be downloaded from [www.mysql.com] (http://www.mysql.com).
 
 Setup
 ---
