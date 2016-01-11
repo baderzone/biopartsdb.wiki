@@ -21,3 +21,5 @@ table to store experiment information, and an sPCRProduct table to store informa
 Plates are organised hierarchically; the system has a table to keep track of plate information (e.g. name), and an associate PlateWell table to keep track of the content of each well. 
 
 Following this pattern, it easy to extend the software to implement different type of experiments.
+
+## Example removing the white-blue screening step
