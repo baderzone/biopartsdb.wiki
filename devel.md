@@ -24,13 +24,12 @@ Following this pattern, it easy to extend the software to implement different ty
 
 ## Example removing the white-blue screening step
 Some synthesis workflows do not require white-blue screening. BioPartsDB can be easily customized in three steps.
-The trick requires just few edits on the transformantion report view and the pick colonies screen.
+The idea is that we do not need to store the number of white, blue, and light blue colonies but just the total
+number of colonies in our plate. To do that, we will store this info in the white_count field and we set the others
+to zero. Finally, we update the views to use only the white_count as the number of grown colonies.
 
 ### Database
-The transformation table contains three fields, `white_count, blue_count, light_blue_count` to store the number
-of each type of transformants. We are gonna use just the white_count field to keep track of the number of colonies;
-since we do not do any white-blue selection, the `blue_count, light_blue_count` fields are set to zero.
-It is clear at this point that the database structure has not changed.
+The database structure has not changed; we just set to zero the blue and light_blue fields.
 
 ### Controllers
 We do not require any changes in the controllers. BioPartsDB only stores counts for each transformants, so the logic
@@ -44,10 +43,12 @@ To do that, we first remove the following lines from the app/views/transformatio
 <%= f.input :blue_count %>
 <%= f.input :light_blue_count %>
 ```
-In this way the user can only report the total number of colonies.
+In this way, the user can only report the total number of colonies, which will be stored in white_count.
 
 Successively, we remove the following lines from biopartsdb/app/views/clonings/new.html.erb.
 ```
 <td><%= select_tag "transformations[#{t.id}[blue]]", options_for_select((0..t.blue_count).each {|n| [n,n]}) %></td>
 <td><%= select_tag "transformations[#{t.id}[light_blue]]", options_for_select((0..t.light_blue_count).each {|n| [n,n]}) %></td>
 ```
+
+In this way, the user can pick at most the number of colonies stored in the white_count fields, which at this point is total number of colonies from the transformation step.
