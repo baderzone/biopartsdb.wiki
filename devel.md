@@ -31,7 +31,7 @@ to zero. Finally, we update the views to use only the white_count as the number 
 ### Database
 The database structure has not changed; we just set to zero the blue and light_blue fields.
 
-### Controllers
+### Controllers
 We do not require any changes in the controllers. BioPartsDB only stores counts for each transformants, so the logic
 remain the same.
 
