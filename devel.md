@@ -44,3 +44,10 @@ To do that, we first remove the following lines from the app/views/transformatio
 				<%= f.input :blue_count %>
 				<%= f.input :light_blue_count %>
 ```
+In this way the user can only report the total number of colonies.
+
+Successively, we remove the following lines from biopartsdb/app/views/clonings/new.html.erb.
+```
+						<td><%= select_tag "transformations[#{t.id}[blue]]", options_for_select((0..t.blue_count).each {|n| [n,n]}) %></td>
+						<td><%= select_tag "transformations[#{t.id}[light_blue]]", options_for_select((0..t.light_blue_count).each {|n| [n,n]}) %></td>
+```
