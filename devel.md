@@ -23,3 +23,24 @@ Plates are organised hierarchically; the system has a table to keep track of pla
 Following this pattern, it easy to extend the software to implement different type of experiments.
 
 ## Example removing the white-blue screening step
+Some synthesis workflows do not require white-blue screening. BioPartsDB can be easily customized in three steps.
+The trick requires just few edits on the transformantion report view and the pick colonies screen.
+
+### Database
+The transformation table contains three fields, `white_count, blue_count, light_blue_count` to store the number
+of each type of transformants. We are gonna use just the white_count field to keep track of the number of colonies;
+since we do not do any white-blue selection, the `blue_count, light_blue_count` fields are set to zero.
+It is clear at this point that the database structure has not changed.
+
+### Controllers
+We do not require any changes in the controllers. BioPartsDB only stores counts for each transformants, so the logic
+remain the same.
+
+### Views
+We need to change two views to reflect the fact that we are gonna store everything in the white_count field.
+To do that, we first remove the following lines from the app/views/transformations/edit.html.erb file.
+
+```
+				<%= f.input :blue_count %>
+				<%= f.input :light_blue_count %>
+```
