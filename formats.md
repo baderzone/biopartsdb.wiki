@@ -1,4 +1,4 @@
-## BioPartsBuilder design file
+## BioPartsDB part files
 The system requires a Comma Separated Values (CSV) file with the following columns.
 
 1. **Part Name**: arbitrary alpha numerical name
