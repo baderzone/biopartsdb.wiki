@@ -12,7 +12,7 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 
 Each row is a biological part.
 
-This file can also be created from [BioPartsBuilder](http://public.biopartsbuilder.org)
+An example can be downloaded from [here](https://s3.amazonaws.com/biopartsdb-wiki/parts.csv).  This file can also be created from [BioPartsBuilder](http://public.biopartsbuilder.org)
 
 ## BioPartsDB oligo files
 The system requires a Comma Separated Values (CSV) file with the following columns.
@@ -25,6 +25,8 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 
 Each row is a well in the plate.
 
+An example can be downloaded from [here](https://s3.amazonaws.com/biopartsdb-wiki/oligo_plate.csv)
+
 ## BioPartsDB sequencing reports
 The system requires a Comma Separated Values (CSV) file with the following columns.
 
@@ -33,3 +35,5 @@ The system requires a Comma Separated Values (CSV) file with the following colum
 * **Sequencing QC**: PASS, FAIL, CHECK, FIXABLE, MISLABELLED
 
 Each row is a well in the plate.
+
+An example can be downloaded from [here](https://s3.amazonaws.com/biopartsdb-wiki/sequencing_qc.csv)
