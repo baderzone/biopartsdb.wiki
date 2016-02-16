@@ -5,3 +5,4 @@ Synthetic biology has become a widely-used technology, and expanding application
 * [File Formats](https://github.com/baderzone/biopartsdb/wiki/formats)
 * [Development](https://github.com/baderzone/biopartsdb/wiki/devel)
 * [Users](https://github.com/baderzone/biopartsdb/wiki/users)
+* [Tutorial Movies](https://github.com/baderzone/biopartsdb/wiki/Tutorial-Movies)
